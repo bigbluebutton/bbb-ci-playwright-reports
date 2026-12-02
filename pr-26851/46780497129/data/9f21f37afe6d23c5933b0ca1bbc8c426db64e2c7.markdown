@@ -1,0 +1,216 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Profile" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: 
+            - button "Participants" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: 
+              - generic [ref=e15]: "1"
+            - button "Messages" [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: 
+            - button "Shared Notes" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: 
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - button "Apps Gallery" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: 
+            - button "Breakout Rooms" [expanded] [active] [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+            - button "Polling" [ref=e26] [cursor=pointer]:
+              - generic [ref=e27]: 
+            - button "Timer and Stopwatch" [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]: 
+          - separator [ref=e30]
+          - generic [ref=e31]:
+            - button "Learning Analytics Dashboard" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: 
+            - button "Settings" [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - heading "Breakout Rooms" [level=2] [ref=e41]
+            - button "Cancel" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+          - separator [ref=e46]
+          - generic [ref=e47]:
+            - generic [ref=e48]: Duration of Breakout Rooms
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - spinbutton "Hours" [ref=e51]: "00"
+                - generic [ref=e52]:
+                  - button "Increase breakout time" [ref=e53] [cursor=pointer]
+                  - button "Decrease breakout time" [ref=e54] [cursor=pointer]
+                - generic [ref=e55]: Hours
+              - generic [ref=e56]:
+                - spinbutton "Minutes" [ref=e57]: "15"
+                - generic [ref=e58]:
+                  - button "Increase breakout time" [ref=e59] [cursor=pointer]
+                  - button "Decrease breakout time" [ref=e60] [cursor=pointer]
+                - generic [ref=e61]: Minutes
+              - generic [ref=e62]:
+                - spinbutton "Seconds" [ref=e63]: "00"
+                - generic [ref=e64]:
+                  - button "Increase breakout time" [ref=e65] [cursor=pointer]
+                  - button "Decrease breakout time" [ref=e66] [cursor=pointer]
+                - generic [ref=e67]: Seconds
+          - separator [ref=e68]
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - button "Decrease number of rooms" [disabled] [ref=e71]: ‹
+              - generic [ref=e72]: "02"
+              - button "Increase number of rooms" [ref=e73] [cursor=pointer]: ›
+            - button "Assigns unassigned moderators randomly to breakout rooms" [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]: 
+          - button "More Options" [ref=e76] [cursor=pointer]:
+            - img [ref=e78]
+            - text: More Options
+          - generic:
+            - generic [ref=e80] [cursor=pointer]:
+              - checkbox "Allow users to choose rooms" [ref=e83]
+              - text: Allow users to choose rooms
+            - generic [ref=e86] [cursor=pointer]:
+              - checkbox "Save whiteboard" [ref=e89]
+              - text: Save whiteboard
+            - generic [ref=e92] [cursor=pointer]:
+              - checkbox "Save shared notes" [ref=e95]
+              - text: Save shared notes
+            - generic [ref=e98] [cursor=pointer]:
+              - checkbox "Send invitation to assigned moderators" [ref=e101]
+              - text: Send invitation to assigned moderators
+            - generic [ref=e104] [cursor=pointer]:
+              - checkbox "Propagate the current lock settings" [ref=e107]
+              - text: Propagate the current lock settings
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e112]: ℹ
+              - generic [ref=e113]:
+                - strong [ref=e114]: Did you know?
+                - text: You need to drag the names of the users to add them to a Breakout Room.
+                - button "Got it!" [ref=e115] [cursor=pointer]
+              - button "Cancel" [ref=e116] [cursor=pointer]: ✕
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - generic [ref=e119]: Unassigned Users
+                - generic [ref=e120]: "01"
+              - generic [ref=e122]: Moderator (You)
+            - generic [ref=e123]:
+              - generic [ref=e125]:
+                - generic [ref=e126] [cursor=pointer]: Room 1
+                - generic [ref=e127]:
+                  - generic [ref=e128]: "00"
+                  - generic [ref=e130]: 
+              - generic [ref=e132]:
+                - generic [ref=e133] [cursor=pointer]: Room 2
+                - generic [ref=e134]:
+                  - generic [ref=e135]: "00"
+                  - generic [ref=e137]: 
+          - generic [ref=e138]:
+            - button "Start" [disabled]:
+              - generic: Start
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "random-1768936" [level=1] [ref=e144]:
+              - button "random-1768936" [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]: random-1768936
+                - generic [ref=e147]: 
+            - generic [ref=e148]:
+              - heading "Session control" [level=2] [ref=e149]
+              - button "View users' connection status" [ref=e151] [cursor=pointer]
+              - button "Leave" [ref=e161] [cursor=pointer]:
+                - generic [ref=e162]: 
+              - button "Options" [ref=e164] [cursor=pointer]:
+                - generic [ref=e166]: 
+          - heading "Talking people" [level=2] [ref=e168]
+        - region [ref=e169]:
+          - heading "Presentation area" [level=2] [ref=e170]
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]: "Slide content start Welcome To BigBlueButton BigBlueButton is an open source web conferencing system designed for online learning CHAT WEBCAMS AUDIO BREAKOUT ROOMS ! Send public and private \" Hold visual meetings. % Communicate using high ( Form teams of users for messages. quality audio. group work. t POLLING EMOJIS SCREEN SHARING MULTI-USER WHITEBOARD # Poll your users anytime. & Express yourself. $ Share your screen. ' Draw together. For more information visit bigbluebutton.org ➔ Slide content end"
+              - generic [ref=e175]:
+                - button "Undo" [ref=e176] [cursor=pointer]
+                - button "Redo" [ref=e178] [cursor=pointer]
+              - button "Whiteboard Whiteboard options" [ref=e182] [cursor=pointer]:
+                - img [ref=e183]
+              - generic [ref=e186]:
+                - generic [ref=e187]:
+                  - img
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e192]:
+                            - button "Select — V" [ref=e193] [cursor=pointer]
+                            - button "Hand — H" [ref=e195] [cursor=pointer]
+                            - button "Highlight — ⇧ D" [ref=e197] [cursor=pointer]
+                            - button "Draw — D" [ref=e199] [cursor=pointer]
+                            - button "Eraser — E" [ref=e201] [cursor=pointer]
+                            - button "Arrow — A" [ref=e203] [cursor=pointer]
+                            - button "Text — T" [ref=e205] [cursor=pointer]
+                            - button "Note — N" [ref=e207] [cursor=pointer]
+                            - button "Rectangle — R" [ref=e209] [cursor=pointer]
+                            - button "Ellipse — O" [ref=e211] [cursor=pointer]
+                            - button "More" [ref=e213] [cursor=pointer]
+                            - button "Actions" [ref=e216] [cursor=pointer]
+                          - button "Styles" [ref=e220] [cursor=pointer]
+            - generic [ref=e222]:
+              - generic [ref=e224]:
+                - button "Previous slide" [disabled] [ref=e225] [cursor=pointer]:
+                  - generic [ref=e227]: 
+                - combobox "Skip slide" [ref=e228] [cursor=pointer]:
+                  - option "Slide 1" [selected]
+                  - option "Slide 2"
+                  - option "Slide 3"
+                  - option "Slide 4"
+                  - option "Slide 5"
+                  - option "Slide 6"
+                  - option "Slide 7"
+                  - option "Slide 8"
+                  - option "Slide 9"
+                  - option "Slide 10"
+                  - option "Slide 11"
+                  - option "Slide 12"
+                  - option "Slide 13"
+                  - option "Slide 14"
+                  - option "Slide 15"
+                - button "Next slide (2)" [ref=e229] [cursor=pointer]:
+                  - generic [ref=e231]: 
+              - generic [ref=e232]:
+                - button "Turn multi-user whiteboard on" [ref=e233] [cursor=pointer]:
+                  - generic [ref=e235]: 
+                - generic [ref=e237]:
+                  - button "Zoom out" [disabled] [ref=e239] [cursor=pointer]:
+                    - generic [ref=e241]: 
+                  - button "Reset Zoom" [disabled] [ref=e243]: 100%
+                  - button "Zoom in 125%" [ref=e245] [cursor=pointer]:
+                    - generic [ref=e247]: 
+                - button "Presentation Fit to width" [ref=e248] [cursor=pointer]:
+                  - generic [ref=e250]: 
+        - region "Notifications Alt+T"
+        - region "Actions bar" [ref=e251]:
+          - heading "Actions bar" [level=2] [ref=e252]
+          - generic [ref=e253]:
+            - generic [ref=e254]:
+              - button "Join audio" [ref=e256] [cursor=pointer]:
+                - generic [ref=e258]: 
+              - button "Share webcam" [ref=e260] [cursor=pointer]:
+                - generic [ref=e262]: 
+              - button "Share your screen" [ref=e264] [cursor=pointer]:
+                - generic [ref=e266]: 
+              - button "Share a reaction" [ref=e269] [cursor=pointer]:
+                - generic [ref=e271]: 
+              - button "Raise your hand" [ref=e272] [cursor=pointer]:
+                - generic [ref=e274]: 
+            - generic [ref=e276]:
+              - button "Minimize presentation" [ref=e277] [cursor=pointer]:
+                - generic [ref=e279]: 
+              - button "Media Area" [ref=e281] [cursor=pointer]:
+                - generic [ref=e283]: 
+```
