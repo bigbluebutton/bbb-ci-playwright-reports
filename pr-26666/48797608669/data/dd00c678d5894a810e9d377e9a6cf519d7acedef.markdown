@@ -1,0 +1,180 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Profile" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: 
+            - button "Participants, 2" [expanded] [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: 
+              - generic [ref=e15]: "2"
+            - button "Messages, unread messages" [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: 
+            - button "Shared Notes" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: 
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - button "Apps Gallery" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: 
+            - button "Breakout Rooms" [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+            - button "Polling" [ref=e26] [cursor=pointer]:
+              - generic [ref=e27]: 
+            - button "Timer and Stopwatch" [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]: 
+          - separator [ref=e30]
+          - generic [ref=e31]:
+            - button "Learning Analytics Dashboard" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: 
+            - button "Settings" [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - heading "Users (2)" [level=2] [ref=e41]
+            - button "Save user names" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+            - button "Minimize User List" [ref=e47] [cursor=pointer]:
+              - generic [ref=e49]: 
+          - separator [ref=e50]
+          - generic [ref=e51]:
+            - generic [ref=e52]: 
+            - textbox "Search users" [ref=e53]
+          - list [ref=e55]:
+            - list [ref=e56]:
+              - listitem [ref=e57]:
+                - listitem "Moderator" [ref=e58]:
+                  - generic [ref=e61]:
+                    - generic [ref=e63]: Moderator (You)
+                    - generic [ref=e64]: Presenter | Moderator
+              - listitem [ref=e65]:
+                - listitem "Attendee" [ref=e66]:
+                  - generic [ref=e70]: ⏰
+                  - generic [ref=e73]: Attendee
+                  - generic [ref=e74]:
+                    - button "Start a private chat with Attendee" [ref=e76] [cursor=pointer]:
+                      - generic [ref=e77]: 
+                    - button "Unmute Attendee" [active] [ref=e79] [cursor=pointer]:
+                      - generic [ref=e80]: 
+                    - button "Give whiteboard access to Attendee" [ref=e82] [cursor=pointer]:
+                      - generic [ref=e83]: 
+                    - generic [ref=e84]: "|"
+                    - button "More options for Attendee" [ref=e86] [cursor=pointer]:
+                      - generic [ref=e87]: 
+          - separator [ref=e88]
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: Mute all users except presenter
+              - generic [ref=e92]: Mutes all users in the session except the presenter
+              - button "Mute all users except presenter" [ref=e93] [cursor=pointer]:
+                - generic [ref=e94]: 
+            - generic [ref=e95]:
+              - generic [ref=e96]: Permissions and Policies
+              - generic [ref=e97]: Restrict participants from using specific features.
+              - button "Permissions and Policies" [ref=e98] [cursor=pointer]:
+                - generic [ref=e99]: 
+            - button "Clear all reactions" [ref=e100] [cursor=pointer]
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - heading "random-6860077" [level=1] [ref=e106]:
+              - button "random-6860077" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: random-6860077
+                - generic [ref=e109]: 
+            - generic [ref=e110]:
+              - heading "Session control" [level=2] [ref=e111]
+              - 'button "View users'' connection status, connection: good" [ref=e113] [cursor=pointer]'
+              - button "Leave" [ref=e123] [cursor=pointer]:
+                - generic [ref=e124]: 
+              - button "Options" [ref=e126] [cursor=pointer]:
+                - generic [ref=e128]: 
+          - heading "Talking people" [level=2] [ref=e130]
+        - region [ref=e131]:
+          - heading "Presentation area" [level=2] [ref=e132]
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: "Slide content start Welcome To BigBlueButton BigBlueButton is an open source web conferencing system designed for online learning CHAT WEBCAMS AUDIO BREAKOUT ROOMS ! Send public and private \" Hold visual meetings. % Communicate using high ( Form teams of users for messages. quality audio. group work. t POLLING EMOJIS SCREEN SHARING MULTI-USER WHITEBOARD # Poll your users anytime. & Express yourself. $ Share your screen. ' Draw together. For more information visit bigbluebutton.org ➔ Slide content end"
+              - generic [ref=e137]:
+                - button "Undo" [ref=e138] [cursor=pointer]
+                - button "Redo" [ref=e140] [cursor=pointer]
+              - button "Whiteboard Whiteboard options" [ref=e144] [cursor=pointer]:
+                - img [ref=e145]
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - img
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e154]:
+                            - button "Select — V" [ref=e155] [cursor=pointer]
+                            - button "Hand — H" [ref=e157] [cursor=pointer]
+                            - button "Highlight — ⇧ D" [ref=e159] [cursor=pointer]
+                            - button "Draw — D" [ref=e161] [cursor=pointer]
+                            - button "Eraser — E" [ref=e163] [cursor=pointer]
+                            - button "Arrow — A" [ref=e165] [cursor=pointer]
+                            - button "Text — T" [ref=e167] [cursor=pointer]
+                            - button "Note — N" [ref=e169] [cursor=pointer]
+                            - button "Rectangle — R" [ref=e171] [cursor=pointer]
+                            - button "Ellipse — O" [ref=e173] [cursor=pointer]
+                            - button "More" [ref=e175] [cursor=pointer]
+                            - button "Actions" [ref=e178] [cursor=pointer]
+                          - button "Styles" [ref=e182] [cursor=pointer]
+            - generic [ref=e184]:
+              - generic [ref=e186]:
+                - button "Previous slide" [disabled] [ref=e187] [cursor=pointer]:
+                  - generic [ref=e189]: 
+                - combobox "Skip slide" [ref=e190] [cursor=pointer]:
+                  - option "Slide 1" [selected]
+                  - option "Slide 2"
+                  - option "Slide 3"
+                  - option "Slide 4"
+                  - option "Slide 5"
+                  - option "Slide 6"
+                  - option "Slide 7"
+                  - option "Slide 8"
+                  - option "Slide 9"
+                  - option "Slide 10"
+                  - option "Slide 11"
+                  - option "Slide 12"
+                  - option "Slide 13"
+                  - option "Slide 14"
+                  - option "Slide 15"
+                - button "Next slide (2)" [ref=e191] [cursor=pointer]:
+                  - generic [ref=e193]: 
+              - generic [ref=e194]:
+                - button "Turn multi-user whiteboard on" [ref=e195] [cursor=pointer]:
+                  - generic [ref=e197]: 
+                - generic [ref=e199]:
+                  - button "Zoom out" [disabled] [ref=e201] [cursor=pointer]:
+                    - generic [ref=e203]: 
+                  - button "Reset Zoom" [disabled] [ref=e205]: 100%
+                  - button "Zoom in 125%" [ref=e207] [cursor=pointer]:
+                    - generic [ref=e209]: 
+                - button "Presentation Fit to width" [ref=e210] [cursor=pointer]:
+                  - generic [ref=e212]: 
+        - region "Notifications Alt+T"
+        - region "Actions bar" [ref=e213]:
+          - heading "Actions bar" [level=2] [ref=e214]
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - button "Join audio" [ref=e218] [cursor=pointer]:
+                - generic [ref=e220]: 
+              - button "Share webcam" [ref=e222] [cursor=pointer]:
+                - generic [ref=e224]: 
+              - button "Share your screen" [ref=e226] [cursor=pointer]:
+                - generic [ref=e228]: 
+              - button "Share a reaction" [ref=e231] [cursor=pointer]:
+                - generic [ref=e233]: 
+              - button "Raise your hand" [ref=e234] [cursor=pointer]:
+                - generic [ref=e236]: 
+            - generic [ref=e238]:
+              - button "Minimize presentation" [ref=e239] [cursor=pointer]:
+                - generic [ref=e241]: 
+              - button "Media Area" [ref=e243] [cursor=pointer]:
+                - generic [ref=e245]: 
+```
