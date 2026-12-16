@@ -57,9 +57,9 @@
                 - img [ref=e71]
         - generic [ref=e75]:
           - generic [ref=e76]:
-            - heading "random-9267185" [level=1] [ref=e79]:
-              - button "random-9267185" [ref=e80] [cursor=pointer]:
-                - generic [ref=e81]: random-9267185
+            - heading "random-7559038" [level=1] [ref=e79]:
+              - button "random-7559038" [ref=e80] [cursor=pointer]:
+                - generic [ref=e81]: random-7559038
                 - generic [ref=e82]: 
             - generic [ref=e83]:
               - heading "Session control" [level=2] [ref=e84]
