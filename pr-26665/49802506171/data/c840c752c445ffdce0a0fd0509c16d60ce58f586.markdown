@@ -1,0 +1,191 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Profile" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: 
+            - button "Participants, 2" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: 
+              - generic [ref=e15]: "2"
+            - button "Messages" [expanded] [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: 
+            - button "Shared Notes" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: 
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - button "Apps Gallery" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: 
+            - button "Breakout Rooms" [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+            - button "Polling" [ref=e26] [cursor=pointer]:
+              - generic [ref=e27]: 
+            - button "Timer and Stopwatch" [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]: 
+          - separator [ref=e30]
+          - generic [ref=e31]:
+            - button "Learning Analytics Dashboard" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: 
+            - button "Settings" [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - generic [ref=e38]:
+          - heading "Messages" [level=2] [ref=e39]
+          - generic [ref=e40]:
+            - heading "Messages" [level=2] [ref=e41]
+            - button "Chat options" [ref=e44] [cursor=pointer]:
+              - generic [ref=e46]: 
+            - button "Minimize Messages" [ref=e48] [cursor=pointer]:
+              - generic [ref=e50]: 
+          - separator [ref=e51]
+          - generic [ref=e53]:
+            - list [ref=e57]:
+              - listitem [ref=e59]:
+                - paragraph [ref=e62]:
+                  - generic [ref=e63]: 
+                  - text: Moderator is now the presenter
+              - generic [ref=e65]:
+                - generic [ref=e66]:
+                  - generic [ref=e69]: 
+                  - listitem [ref=e70]:
+                    - generic [ref=e71]:
+                      - generic [ref=e72]: Poll Results
+                      - generic [ref=e73]:
+                        - button "Copy results" [ref=e74] [cursor=pointer]:
+                          - generic [ref=e75]: 
+                        - button "Download as PNG" [ref=e76] [cursor=pointer]:
+                          - generic [ref=e77]: 
+                      - time [ref=e78]: 1:12 PM
+                - listitem [ref=e79]:
+                  - generic [ref=e80]:
+                    - img [ref=e85]:
+                      - generic [ref=e87]:
+                        - generic [ref=e89]: "0"
+                        - generic [ref=e91]: "1"
+                        - generic [ref=e93]: "2"
+                        - generic [ref=e95]: "3"
+                        - generic [ref=e97]: "4"
+                      - generic [ref=e99]:
+                        - generic [ref=e102]: Yes (1)
+                        - generic [ref=e105]: No (0)
+                        - generic [ref=e108]: Abstention (0)
+                    - paragraph [ref=e114]: "Yes: 1 vote, No: 0 votes, Abstention: 0 votes."
+                    - list [ref=e115]:
+                      - listitem [ref=e116]: Yes — 1
+                      - listitem [ref=e117]: No — 0
+                      - listitem [ref=e118]: Abstention — 0
+            - button [ref=e120] [cursor=pointer]:
+              - generic [ref=e121]: 
+            - generic [ref=e124]:
+              - combobox "Message input for chat Public Chat" [ref=e125]
+              - button "Send message" [ref=e127] [cursor=pointer]:
+                - img [ref=e128]
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - heading "random-7769681" [level=1] [ref=e136]:
+              - button "random-7769681" [ref=e137] [cursor=pointer]:
+                - generic [ref=e138]: random-7769681
+                - generic [ref=e139]: 
+            - generic [ref=e140]:
+              - heading "Session control" [level=2] [ref=e141]
+              - 'button "View users'' connection status, connection: good" [ref=e143] [cursor=pointer]'
+              - button "Leave" [ref=e153] [cursor=pointer]:
+                - generic [ref=e154]: 
+              - button "Options" [ref=e156] [cursor=pointer]:
+                - generic [ref=e158]: 
+          - heading "Talking people" [level=2] [ref=e160]
+        - region [ref=e161]:
+          - heading "Presentation area" [level=2] [ref=e162]
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - generic [ref=e166]: Slide content start This slide left blank for whiteboard Slide content end
+              - generic [ref=e167]:
+                - button "Undo" [ref=e168] [cursor=pointer]
+                - button "Redo" [ref=e170] [cursor=pointer]
+              - button "Whiteboard Whiteboard options" [ref=e174] [cursor=pointer]:
+                - img [ref=e175]
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - img
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e184]:
+                            - button "Select — V" [ref=e185] [cursor=pointer]
+                            - button "Hand — H" [ref=e187] [cursor=pointer]
+                            - button "Highlight — ⇧ D" [ref=e189] [cursor=pointer]
+                            - button "Draw — D" [ref=e191] [cursor=pointer]
+                            - button "Eraser — E" [ref=e193] [cursor=pointer]
+                            - button "Arrow — A" [ref=e195] [cursor=pointer]
+                            - button "Text — T" [ref=e197] [cursor=pointer]
+                            - button "Note — N" [ref=e199] [cursor=pointer]
+                            - button "Rectangle — R" [ref=e201] [cursor=pointer]
+                            - button "Ellipse — O" [ref=e203] [cursor=pointer]
+                            - button "More" [ref=e205] [cursor=pointer]
+                            - button "Actions" [ref=e208] [cursor=pointer]
+                          - button "Styles" [ref=e212] [cursor=pointer]
+            - generic [ref=e214]:
+              - generic [ref=e216]:
+                - button "Previous slide (4)" [ref=e217] [cursor=pointer]:
+                  - generic [ref=e219]: 
+                - combobox "Skip slide" [ref=e220] [cursor=pointer]:
+                  - option "Slide 1"
+                  - option "Slide 2"
+                  - option "Slide 3"
+                  - option "Slide 4"
+                  - option "Slide 5" [selected]
+                  - option "Slide 6"
+                  - option "Slide 7"
+                  - option "Slide 8"
+                  - option "Slide 9"
+                  - option "Slide 10"
+                  - option "Slide 11"
+                  - option "Slide 12"
+                  - option "Slide 13"
+                  - option "Slide 14"
+                  - option "Slide 15"
+                - button "Next slide (6)" [ref=e221] [cursor=pointer]:
+                  - generic [ref=e223]: 
+                - button "Insert pages" [ref=e225] [cursor=pointer]:
+                  - generic [ref=e227]: 
+              - generic [ref=e228]:
+                - button "Turn multi-user whiteboard on" [ref=e229] [cursor=pointer]:
+                  - generic [ref=e231]: 
+                - generic [ref=e233]:
+                  - button "Zoom out" [disabled] [ref=e235] [cursor=pointer]:
+                    - generic [ref=e237]: 
+                  - button "Reset Zoom" [disabled] [ref=e239]: 100%
+                  - button "Zoom in 125%" [ref=e241] [cursor=pointer]:
+                    - generic [ref=e243]: 
+                - button "Presentation Fit to width" [ref=e244] [cursor=pointer]:
+                  - generic [ref=e246]: 
+        - region "Notifications Alt+T"
+        - region "Actions bar" [ref=e247]:
+          - heading "Actions bar" [level=2] [ref=e248]
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - button "Join audio" [ref=e252] [cursor=pointer]:
+                - generic [ref=e254]: 
+              - button "Share webcam" [ref=e256] [cursor=pointer]:
+                - generic [ref=e258]: 
+              - button "Share your screen" [ref=e260] [cursor=pointer]:
+                - generic [ref=e262]: 
+              - button "Share a reaction" [ref=e265] [cursor=pointer]:
+                - generic [ref=e267]: 
+              - button "Layout view" [ref=e269] [cursor=pointer]:
+                - img [ref=e271]
+              - button "Raise your hand" [ref=e274] [cursor=pointer]:
+                - generic [ref=e276]: 
+            - generic [ref=e278]:
+              - button "Minimize presentation" [ref=e279] [cursor=pointer]:
+                - generic [ref=e281]: 
+              - button "Media Area" [ref=e283] [cursor=pointer]:
+                - generic [ref=e285]: 
+  - generic [ref=e286]: "0"
+```
