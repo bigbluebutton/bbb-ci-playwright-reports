@@ -1,0 +1,207 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: 
+            - button [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: 
+              - generic [ref=e15]: "2"
+            - button [expanded] [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: 
+            - button [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: 
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - button [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: 
+            - button [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+            - button [ref=e26] [cursor=pointer]:
+              - generic [ref=e27]: 
+            - button [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]: 
+          - separator [ref=e30]
+          - generic [ref=e31]:
+            - button [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: 
+            - button [active] [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - generic [ref=e38]:
+          - heading [level=2] [ref=e39]: Messages
+          - generic [ref=e40]:
+            - heading [level=2] [ref=e41]: Messages
+            - button [ref=e44] [cursor=pointer]:
+              - generic [ref=e46]: 
+            - button [ref=e48] [cursor=pointer]:
+              - generic [ref=e50]: 
+          - separator [ref=e51]
+          - generic [ref=e53]:
+            - list [ref=e57]:
+              - listitem [ref=e59]:
+                - paragraph [ref=e62]:
+                  - generic [ref=e63]: 
+                  - text: Moderator is now the presenter
+            - button [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]: 
+            - generic [ref=e69]:
+              - combobox [ref=e70]
+              - button [ref=e72] [cursor=pointer]:
+                - img [ref=e73]
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading [level=1] [ref=e81]:
+              - button [ref=e82] [cursor=pointer]:
+                - generic [ref=e83]: random-3612704
+                - generic [ref=e84]: 
+            - generic [ref=e85]:
+              - heading [level=2] [ref=e86]: Session control
+              - button [ref=e89]:
+                - img [ref=e91]
+                - generic [ref=e95]: Not recording
+                - generic [ref=e97]: Start recording
+              - button [ref=e99] [cursor=pointer]
+              - button [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: 
+              - button [ref=e112] [cursor=pointer]:
+                - generic [ref=e114]: 
+          - generic [ref=e115]:
+            - heading [level=2] [ref=e116]: Talking people
+            - generic [ref=e118]:
+              - button [ref=e120] [cursor=pointer]:
+                - generic [ref=e121]: 
+                - generic [ref=e122]: Moderator
+              - button [ref=e124] [cursor=pointer]:
+                - generic [ref=e125]: 
+                - generic [ref=e126]: Attendee
+        - region [ref=e127]:
+          - heading [level=2] [ref=e128]: Presentation area
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - generic [ref=e132]: "Slide content start Welcome To BigBlueButton BigBlueButton is an open source web conferencing system designed for online learning CHAT WEBCAMS AUDIO BREAKOUT ROOMS ! Send public and private \" Hold visual meetings. % Communicate using high ( Form teams of users for messages. quality audio. group work. t POLLING EMOJIS SCREEN SHARING MULTI-USER WHITEBOARD # Poll your users anytime. & Express yourself. $ Share your screen. ' Draw together. For more information visit bigbluebutton.org ➔ Slide content end"
+              - generic [ref=e133]:
+                - button [ref=e134] [cursor=pointer]
+                - button [ref=e136] [cursor=pointer]
+              - button [ref=e140] [cursor=pointer]:
+                - img [ref=e141]
+              - generic [ref=e144]:
+                - generic [ref=e145]:
+                  - img
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e150]:
+                            - button [ref=e151] [cursor=pointer]
+                            - button [ref=e153] [cursor=pointer]
+                            - button [ref=e155] [cursor=pointer]
+                            - button [ref=e157] [cursor=pointer]
+                            - button [ref=e159] [cursor=pointer]
+                            - button [ref=e161] [cursor=pointer]
+                            - button [ref=e163] [cursor=pointer]
+                            - button [ref=e165] [cursor=pointer]
+                            - button [ref=e167] [cursor=pointer]
+                            - button [ref=e169] [cursor=pointer]
+                            - button [ref=e171] [cursor=pointer]
+                            - button [ref=e174] [cursor=pointer]
+                          - button [ref=e178] [cursor=pointer]
+            - generic [ref=e180]:
+              - generic [ref=e182]:
+                - button [disabled] [ref=e183] [cursor=pointer]:
+                  - generic [ref=e185]: 
+                - combobox [ref=e186] [cursor=pointer]
+                - button [ref=e187] [cursor=pointer]:
+                  - generic [ref=e189]: 
+                - button [ref=e191] [cursor=pointer]:
+                  - generic [ref=e193]: 
+              - generic [ref=e194]:
+                - button [ref=e195] [cursor=pointer]:
+                  - generic [ref=e197]: 
+                - generic [ref=e199]:
+                  - button [disabled] [ref=e201] [cursor=pointer]:
+                    - generic [ref=e203]: 
+                  - button [disabled] [ref=e205]: 100%
+                  - button [ref=e207] [cursor=pointer]:
+                    - generic [ref=e209]: 
+                - button [ref=e210] [cursor=pointer]:
+                  - generic [ref=e212]: 
+        - generic [ref=e213]:
+          - alert [ref=e214] [cursor=pointer]:
+            - alert [ref=e215]:
+              - generic [ref=e217]:
+                - generic [ref=e218]: 
+                - generic [ref=e219]: "The guest policy is now: Ask moderator"
+            - text: 
+            - progressbar [ref=e222]
+          - alert [ref=e223] [cursor=pointer]:
+            - alert [ref=e224]:
+              - generic [ref=e226]:
+                - generic [ref=e227]: 
+                - generic [ref=e228]: Private chat is disabled
+            - text: 
+            - progressbar [ref=e231]
+          - alert [ref=e232] [cursor=pointer]:
+            - alert [ref=e233]:
+              - generic [ref=e235]:
+                - generic [ref=e236]: 
+                - generic [ref=e237]: Participants can now take presenter without moderator approval
+            - text: 
+            - progressbar [ref=e240]
+          - alert [ref=e241] [cursor=pointer]:
+            - alert [ref=e242]:
+              - generic [ref=e244]:
+                - generic [ref=e245]: 
+                - generic [ref=e246]: Private chat is enabled
+            - text: 
+            - progressbar [ref=e249]
+          - alert [ref=e250] [cursor=pointer]:
+            - alert [ref=e251]:
+              - generic [ref=e253]:
+                - generic [ref=e254]: 
+                - generic [ref=e255]: The whiteboard access has been removed.
+            - text: 
+            - progressbar [ref=e258]
+          - alert [ref=e259] [cursor=pointer]:
+            - alert [ref=e260]:
+              - generic [ref=e262]:
+                - generic [ref=e263]: 
+                - generic [ref=e264]: Room mode changed to Meeting
+            - text: 
+            - progressbar [ref=e267]
+        - region [ref=e268]:
+          - heading [level=2] [ref=e269]: Actions bar
+          - generic [ref=e270]:
+            - generic [ref=e271]:
+              - generic [ref=e273]:
+                - button [ref=e275] [cursor=pointer]:
+                  - generic [ref=e277]: 
+                - button [ref=e279]:
+                  - generic [ref=e280]: 
+              - button [ref=e282] [cursor=pointer]:
+                - generic [ref=e284]: 
+              - button [ref=e286] [cursor=pointer]:
+                - generic [ref=e288]: 
+              - button [ref=e291] [cursor=pointer]:
+                - generic [ref=e293]: 
+              - button [ref=e295] [cursor=pointer]:
+                - img [ref=e297]
+              - button [ref=e300] [cursor=pointer]:
+                - generic [ref=e302]: 
+            - generic [ref=e304]:
+              - button [ref=e305] [cursor=pointer]:
+                - generic [ref=e307]: 
+              - button [ref=e309] [cursor=pointer]:
+                - generic [ref=e311]: 
+  - generic:
+    - tooltip "Settings":
+      - generic: Settings
+      - generic:
+        - img
+```
