@@ -41,7 +41,7 @@
                 - img [ref=e41]
                 - generic [ref=e43]:
                   - combobox "Camera" [ref=e44] [cursor=pointer]: /home/runner/work/bigbluebutton/bigbluebutton/bigbluebutton-tests/playwright/core/media/video.y4m
-                  - textbox: 6680d901f795aeb5e7db9b604d47b0e85f89c8b275fac2a76340120ef0a5b81b
+                  - textbox: 7c7d0a69d2699dc68cd9bbbdf1875a22e18bdfc78ddfb0e9b272f745a0a8d6c4
                   - img
                   - group
               - generic [ref=e45]:
@@ -60,7 +60,7 @@
           - img [ref=e55]
           - generic [ref=e57]: Settings
       - generic [ref=e59]:
-        - heading "random-6712830" [level=1] [ref=e60]
+        - heading "random-8865464" [level=1] [ref=e60]
         - paragraph [ref=e61]: Check your camera and audio, then join when you are ready.
         - button "Join session" [ref=e64] [cursor=pointer]:
           - generic [ref=e65]: Join session
