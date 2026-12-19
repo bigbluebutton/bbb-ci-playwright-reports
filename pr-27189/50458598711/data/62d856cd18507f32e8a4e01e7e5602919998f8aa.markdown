@@ -1,0 +1,235 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - navigation [ref=e7]:
+          - generic [ref=e8]:
+            - generic [ref=e9]:
+              - button [ref=e10] [cursor=pointer]:
+                - generic [ref=e11]: 
+              - button [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: 
+                - generic [ref=e15]: "1"
+              - button [expanded] [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+              - button [ref=e18] [cursor=pointer]:
+                - generic [ref=e19]: 
+            - separator [ref=e20]
+            - generic [ref=e21]:
+              - button [ref=e22] [cursor=pointer]:
+                - generic [ref=e23]: 
+              - button [ref=e24] [cursor=pointer]:
+                - generic [ref=e25]: 
+              - button [ref=e26] [cursor=pointer]:
+                - generic [ref=e27]: 
+              - button [ref=e28] [cursor=pointer]:
+                - generic [ref=e29]: 
+            - separator [ref=e30]
+            - generic [ref=e31]:
+              - button [ref=e32] [cursor=pointer]:
+                - generic [ref=e33]: 
+              - button [expanded] [ref=e34] [cursor=pointer]:
+                - generic [ref=e35]: 
+        - region [ref=e38]:
+          - generic [ref=e39]:
+            - heading [level=2] [ref=e40]: Messages
+            - button [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+            - button [ref=e47] [cursor=pointer]:
+              - generic [ref=e49]: 
+          - separator [ref=e50]
+          - generic [ref=e52]:
+            - list [ref=e56]:
+              - listitem:
+                - paragraph [ref=e61]:
+                  - generic [ref=e62]: 
+                  - text: Moderator is now the presenter
+            - button [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: 
+            - generic [ref=e68]:
+              - combobox [ref=e69]
+              - button [ref=e71] [cursor=pointer]:
+                - img [ref=e72]
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - heading [level=1] [ref=e80]:
+              - button [ref=e81] [cursor=pointer]:
+                - generic [ref=e82]: random-1599815
+                - generic [ref=e83]: 
+            - generic [ref=e84]:
+              - heading [level=2] [ref=e85]: Session control
+              - button [ref=e87] [cursor=pointer]
+              - button [ref=e97] [cursor=pointer]:
+                - generic [ref=e98]: 
+              - button [ref=e100] [cursor=pointer]:
+                - generic [ref=e102]: 
+          - heading [level=2] [ref=e104]: Talking people
+        - region [ref=e105]:
+          - heading [level=2] [ref=e106]: Presentation area
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: "Slide content start Welcome To BigBlueButton BigBlueButton is an open source web conferencing system designed for online learning CHAT WEBCAMS AUDIO BREAKOUT ROOMS ! Send public and private \" Hold visual meetings. % Communicate using high ( Form teams of users for messages. quality audio. group work. t POLLING EMOJIS SCREEN SHARING MULTI-USER WHITEBOARD # Poll your users anytime. & Express yourself. $ Share your screen. ' Draw together. For more information visit bigbluebutton.org ➔ Slide content end"
+              - generic [ref=e111]:
+                - button [ref=e112] [cursor=pointer]
+                - button [ref=e114] [cursor=pointer]
+              - button [ref=e118] [cursor=pointer]:
+                - img [ref=e119]
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - img
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e128]:
+                            - button [ref=e129] [cursor=pointer]
+                            - button [ref=e131] [cursor=pointer]
+                            - button [ref=e133] [cursor=pointer]
+                            - button [ref=e135] [cursor=pointer]
+                            - button [ref=e137] [cursor=pointer]
+                            - button [ref=e139] [cursor=pointer]
+                            - button [ref=e141] [cursor=pointer]
+                            - button [ref=e143] [cursor=pointer]
+                            - button [ref=e145] [cursor=pointer]
+                            - button [ref=e147] [cursor=pointer]
+                            - button [ref=e149] [cursor=pointer]
+                            - button [ref=e152] [cursor=pointer]
+                          - button [ref=e156] [cursor=pointer]
+            - generic [ref=e158]:
+              - generic [ref=e160]:
+                - button [disabled] [ref=e161] [cursor=pointer]:
+                  - generic [ref=e163]: 
+                - combobox [ref=e164] [cursor=pointer]
+                - button [ref=e165] [cursor=pointer]:
+                  - generic [ref=e167]: 
+                - button [ref=e169] [cursor=pointer]:
+                  - generic [ref=e171]: 
+              - generic [ref=e172]:
+                - button [ref=e173] [cursor=pointer]:
+                  - generic [ref=e175]: 
+                - generic [ref=e177]:
+                  - button [disabled] [ref=e179] [cursor=pointer]:
+                    - generic [ref=e181]: 
+                  - button [disabled] [ref=e183]: 100%
+                  - button [ref=e185] [cursor=pointer]:
+                    - generic [ref=e187]: 
+                - button [ref=e188] [cursor=pointer]:
+                  - generic [ref=e190]: 
+        - generic [ref=e191]:
+          - alert [ref=e192] [cursor=pointer]:
+            - alert [ref=e193]:
+              - generic [ref=e195]:
+                - generic [ref=e196]: 
+                - generic [ref=e197]: You have joined the audio conference
+            - text: 
+            - progressbar [ref=e200]
+          - alert [ref=e201] [cursor=pointer]:
+            - alert [ref=e202]:
+              - generic [ref=e204]:
+                - generic [ref=e205]: 
+                - generic [ref=e206]: You have left the audio conference
+            - text: 
+            - progressbar [ref=e209]
+        - region [ref=e210]:
+          - heading [level=2] [ref=e211]: Actions bar
+          - generic [ref=e212]:
+            - generic [ref=e213]:
+              - button [ref=e215] [cursor=pointer]:
+                - generic [ref=e217]: 
+              - button [ref=e219] [cursor=pointer]:
+                - generic [ref=e221]: 
+              - button [ref=e223] [cursor=pointer]:
+                - generic [ref=e225]: 
+              - button [ref=e228] [cursor=pointer]:
+                - generic [ref=e230]: 
+              - button [ref=e232] [cursor=pointer]:
+                - img [ref=e234]
+              - button [ref=e237] [cursor=pointer]:
+                - generic [ref=e239]: 
+            - generic [ref=e241]:
+              - button [ref=e242] [cursor=pointer]:
+                - generic [ref=e244]: 
+              - button [ref=e246] [cursor=pointer]:
+                - generic [ref=e248]: 
+  - dialog "Settings" [active] [ref=e250]:
+    - generic [ref=e251]:
+      - paragraph [ref=e252]: Settings
+      - button "Close Settings" [ref=e253] [cursor=pointer]:
+        - img [ref=e254]
+    - separator [ref=e257]
+    - generic [ref=e260]:
+      - tablist [ref=e261]:
+        - tab "Application Settings" [selected] [ref=e262] [cursor=pointer]:
+          - generic [ref=e263]: Application Settings
+        - tab "Audio" [ref=e264] [cursor=pointer]:
+          - generic [ref=e265]: Audio
+        - tab "Notifications" [ref=e266] [cursor=pointer]:
+          - generic [ref=e267]: Notifications
+        - tab "Data savings" [ref=e268] [cursor=pointer]:
+          - generic [ref=e269]: Data savings
+        - tab "Keyboard shortcuts" [ref=e270] [cursor=pointer]:
+          - generic [ref=e271]: Keyboard shortcuts
+        - tab "About" [ref=e272] [cursor=pointer]:
+          - generic [ref=e273]: About
+      - tabpanel "Application Settings" [ref=e274]:
+        - generic [ref=e275]:
+          - generic [ref=e276]:
+            - heading "Application Settings" [level=3] [ref=e277]
+            - generic [ref=e278]:
+              - generic [ref=e279]:
+                - generic [ref=e281] [cursor=pointer]: Animations
+                - switch "Animations" [checked] [ref=e285] [cursor=pointer]
+              - generic [ref=e288]:
+                - generic [ref=e290] [cursor=pointer]: Audio push to talk
+                - switch "Audio push to talk" [checked] [ref=e294] [cursor=pointer]
+              - generic [ref=e297]:
+                - generic [ref=e299] [cursor=pointer]: Video pagination
+                - switch "Video pagination" [checked] [ref=e303] [cursor=pointer]
+              - generic [ref=e306]:
+                - generic [ref=e308] [cursor=pointer]: Dark mode
+                - switch "Dark mode" [checked] [ref=e312] [cursor=pointer]
+              - generic [ref=e315]:
+                - generic [ref=e317] [cursor=pointer]: Auto Hide Whiteboard Toolbars
+                - switch "Auto Hide Whiteboard Toolbars" [ref=e321] [cursor=pointer]
+              - generic [ref=e324]:
+                - generic [ref=e326] [cursor=pointer]: Collapse recording button
+                - switch "Collapse recording button" [ref=e330] [cursor=pointer]
+              - generic [ref=e333]:
+                - generic [ref=e335] [cursor=pointer]: Disable self-view (all cameras)
+                - switch "Disable self-view (all cameras)" [ref=e339] [cursor=pointer]
+              - generic [ref=e342]:
+                - generic [ref=e344] [cursor=pointer]: Auto close the reactions bar
+                - switch "Auto close the reactions bar" [checked] [ref=e348] [cursor=pointer]
+          - generic [ref=e351]:
+            - heading "Application Language" [level=3] [ref=e352]
+            - generic "Application Language" [ref=e355]:
+              - combobox "English" [ref=e356] [cursor=pointer]:
+                - generic [ref=e357]: English
+              - textbox: en
+              - img
+              - group
+          - generic [ref=e358]:
+            - heading "Font size" [level=3] [ref=e359]
+            - generic [ref=e360]:
+              - paragraph [ref=e361]: Example Sentence for Font
+              - button "Decrease application font size, currently 90%" [ref=e362] [cursor=pointer]:
+                - generic [ref=e363]: 
+              - generic [ref=e364]: 90%
+              - button "Increase application font size, currently 90%" [ref=e365] [cursor=pointer]:
+                - generic [ref=e366]: 
+    - separator [ref=e367]
+    - generic [ref=e368]:
+      - button "Cancel" [ref=e369] [cursor=pointer]:
+        - generic [ref=e370]: Cancel
+      - button "Save" [ref=e371] [cursor=pointer]:
+        - generic [ref=e372]: Save
+  - tooltip "Settings":
+    - generic: Settings
+    - generic:
+      - img
+```
