@@ -1,0 +1,235 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Profile" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: 
+            - button "Participants, 2" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: 
+              - generic [ref=e15]: "2"
+            - button "Messages" [expanded] [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: 
+            - button "Shared Notes" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: 
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - button "Apps Gallery" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: 
+            - button "Breakout Rooms" [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+            - button "Polling" [ref=e26] [cursor=pointer]:
+              - generic [ref=e27]: 
+            - button "Timer and Stopwatch" [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]: 
+          - separator [ref=e30]
+          - generic [ref=e31]:
+            - button "Learning Analytics Dashboard" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: 
+            - button "Settings" [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - generic [ref=e38]:
+          - heading "Messages" [level=2] [ref=e39]
+          - generic [ref=e40]:
+            - heading "Messages" [level=2] [ref=e41]
+            - button "Chat options" [ref=e44] [cursor=pointer]:
+              - generic [ref=e46]: 
+            - button "Minimize Messages" [ref=e48] [cursor=pointer]:
+              - generic [ref=e50]: 
+          - separator [ref=e51]
+          - generic [ref=e53]:
+            - list [ref=e57]:
+              - listitem [ref=e59]:
+                - paragraph [ref=e62]:
+                  - generic [ref=e63]: 
+                  - text: Moderator is now the presenter
+              - generic [ref=e65]:
+                - generic [ref=e66]:
+                  - generic [ref=e69]: 
+                  - listitem [ref=e70]:
+                    - generic [ref=e71]:
+                      - generic [ref=e72]: Poll Results
+                      - generic [ref=e73]:
+                        - button "Copy results" [ref=e74] [cursor=pointer]:
+                          - generic [ref=e75]: 
+                        - button "Download as PNG" [ref=e76] [cursor=pointer]:
+                          - generic [ref=e77]: 
+                      - time [ref=e78]: 4:03 PM
+                - listitem [ref=e79]:
+                  - generic [ref=e80]:
+                    - img [ref=e85]:
+                      - generic [ref=e87]:
+                        - generic [ref=e89]: "0"
+                        - generic [ref=e91]: "1"
+                        - generic [ref=e93]: "2"
+                        - generic [ref=e95]: "3"
+                        - generic [ref=e97]: "4"
+                      - generic [ref=e99]:
+                        - generic [ref=e102]: A (1)
+                        - generic [ref=e105]: B (0)
+                        - generic [ref=e108]: C (0)
+                        - generic [ref=e111]: D (0)
+                    - paragraph [ref=e117]: "A: 1 vote, B: 0 votes, C: 0 votes, D: 0 votes."
+                    - list [ref=e118]:
+                      - listitem [ref=e119]: A — 1
+                      - listitem [ref=e120]: B — 0
+                      - listitem [ref=e121]: C — 0
+                      - listitem [ref=e122]: D — 0
+            - button [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]: 
+            - generic [ref=e128]:
+              - combobox "Message input for chat Public Chat" [active] [ref=e129]
+              - button "Send message" [ref=e131] [cursor=pointer]:
+                - img [ref=e132]
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - heading "random-4285416" [level=1] [ref=e140]:
+              - button "random-4285416" [ref=e141] [cursor=pointer]:
+                - generic [ref=e142]: random-4285416
+                - generic [ref=e143]: 
+            - generic [ref=e144]:
+              - heading "Session control" [level=2] [ref=e145]
+              - 'button "View users'' connection status, connection: good" [ref=e147] [cursor=pointer]'
+              - button "Leave" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]: 
+              - button "Options" [ref=e160] [cursor=pointer]:
+                - generic [ref=e162]: 
+          - heading "Talking people" [level=2] [ref=e164]
+        - region [ref=e165]:
+          - heading "Presentation area" [level=2] [ref=e166]
+          - generic [ref=e168]:
+            - generic [ref=e169]:
+              - generic [ref=e170]: "Slide content start Welcome To BigBlueButton BigBlueButton is an open source web conferencing system designed for online learning CHAT WEBCAMS AUDIO BREAKOUT ROOMS ! Send public and private \" Hold visual meetings. % Communicate using high ( Form teams of users for messages. quality audio. group work. t POLLING EMOJIS SCREEN SHARING MULTI-USER WHITEBOARD # Poll your users anytime. & Express yourself. $ Share your screen. ' Draw together. For more information visit bigbluebutton.org ➔ Slide content end"
+              - generic [ref=e171]:
+                - button "Undo" [ref=e172] [cursor=pointer]
+                - button "Redo" [ref=e174] [cursor=pointer]
+              - button "Whiteboard Whiteboard options" [ref=e178] [cursor=pointer]:
+                - img [ref=e179]
+              - generic [ref=e182]:
+                - generic [ref=e183]:
+                  - img
+                  - img [ref=e193]:
+                    - generic [ref=e195]:
+                      - generic [ref=e197]: "0"
+                      - generic [ref=e199]: "1"
+                      - generic [ref=e201]: "2"
+                      - generic [ref=e203]: "3"
+                      - generic [ref=e205]: "4"
+                    - generic [ref=e207]:
+                      - generic [ref=e210]: A
+                      - generic [ref=e213]: B
+                      - generic [ref=e216]: C
+                      - generic [ref=e219]: D
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [ref=e225]:
+                            - button "Select — V" [ref=e226] [cursor=pointer]
+                            - button "Hand — H" [ref=e228] [cursor=pointer]
+                            - button "Highlight — ⇧ D" [ref=e230] [cursor=pointer]
+                            - button "Draw — D" [ref=e232] [cursor=pointer]
+                            - button "Eraser — E" [ref=e234] [cursor=pointer]
+                            - button "Arrow — A" [ref=e236] [cursor=pointer]
+                            - button "Text — T" [ref=e238] [cursor=pointer]
+                            - button "Note — N" [ref=e240] [cursor=pointer]
+                            - button "Rectangle — R" [ref=e242] [cursor=pointer]
+                            - button "Ellipse — O" [ref=e244] [cursor=pointer]
+                            - button "More" [ref=e246] [cursor=pointer]
+                            - button "Actions" [ref=e249] [cursor=pointer]
+                          - button "Styles" [ref=e253] [cursor=pointer]
+            - generic [ref=e255]:
+              - generic [ref=e257]:
+                - button "Previous slide" [disabled] [ref=e258] [cursor=pointer]:
+                  - generic [ref=e260]: 
+                - combobox "Skip slide" [ref=e261] [cursor=pointer]:
+                  - option "Slide 1" [selected]
+                  - option "Slide 2"
+                  - option "Slide 3"
+                  - option "Slide 4"
+                  - option "Slide 5"
+                  - option "Slide 6"
+                  - option "Slide 7"
+                  - option "Slide 8"
+                  - option "Slide 9"
+                  - option "Slide 10"
+                  - option "Slide 11"
+                  - option "Slide 12"
+                  - option "Slide 13"
+                  - option "Slide 14"
+                  - option "Slide 15"
+                - button "Next slide (2)" [ref=e262] [cursor=pointer]:
+                  - generic [ref=e264]: 
+                - button "Insert pages" [ref=e266] [cursor=pointer]:
+                  - generic [ref=e268]: 
+              - generic [ref=e269]:
+                - button "Turn multi-user whiteboard on" [ref=e270] [cursor=pointer]:
+                  - generic [ref=e272]: 
+                - generic [ref=e274]:
+                  - button "Zoom out" [disabled] [ref=e276] [cursor=pointer]:
+                    - generic [ref=e278]: 
+                  - button "Reset Zoom" [disabled] [ref=e280]: 100%
+                  - button "Zoom in 125%" [ref=e282] [cursor=pointer]:
+                    - generic [ref=e284]: 
+                - button "Presentation Fit to width" [ref=e285] [cursor=pointer]:
+                  - generic [ref=e287]: 
+        - region "Notifications Alt+T":
+          - generic [ref=e288]:
+            - generic [ref=e289] [cursor=pointer]:
+              - alert [ref=e290]:
+                - generic [ref=e292]:
+                  - generic [ref=e293]: 
+                  - generic [ref=e294]: "The current presentation is now: default.pdf"
+              - text: 
+              - generic [ref=e295]:
+                - progressbar "notification timer"
+            - alert [ref=e297] [cursor=pointer]:
+              - alert [ref=e298]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: 
+                  - generic [ref=e302]: You have joined the audio conference
+              - text: 
+              - progressbar "notification timer" [ref=e305]
+            - alert [ref=e306] [cursor=pointer]:
+              - alert [ref=e307]:
+                - generic [ref=e309]:
+                  - generic [ref=e310]: 
+                  - generic [ref=e311]: You have left the audio conference
+              - text: 
+              - progressbar "notification timer" [ref=e314]
+            - alert [ref=e315] [cursor=pointer]:
+              - alert [ref=e316]:
+                - generic [ref=e318]:
+                  - generic [ref=e319]: 
+                  - generic [ref=e320]: Poll results were published
+              - text: 
+              - progressbar "notification timer" [ref=e323]
+        - region "Actions bar" [ref=e324]:
+          - heading "Actions bar" [level=2] [ref=e325]
+          - generic [ref=e326]:
+            - generic [ref=e327]:
+              - button "Join audio" [ref=e329] [cursor=pointer]:
+                - generic [ref=e331]: 
+              - button "Share webcam" [ref=e333] [cursor=pointer]:
+                - generic [ref=e335]: 
+              - button "Share your screen" [ref=e337] [cursor=pointer]:
+                - generic [ref=e339]: 
+              - button "Share a reaction" [ref=e342] [cursor=pointer]:
+                - generic [ref=e344]: 
+              - button "Layout view" [ref=e346] [cursor=pointer]:
+                - img [ref=e348]
+              - button "Raise your hand" [ref=e351] [cursor=pointer]:
+                - generic [ref=e353]: 
+            - generic [ref=e355]:
+              - button "Minimize presentation" [ref=e356] [cursor=pointer]:
+                - generic [ref=e358]: 
+              - button "Media Area" [ref=e360] [cursor=pointer]:
+                - generic [ref=e362]: 
+  - generic [ref=e363]: "0"
+```
