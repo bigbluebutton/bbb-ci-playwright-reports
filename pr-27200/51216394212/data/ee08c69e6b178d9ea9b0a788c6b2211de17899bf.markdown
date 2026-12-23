@@ -1,0 +1,116 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: "تم تغيير العرض التقديمي إلى شريحة: 2"
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - navigation "Sidebar" [ref=e7]:
+          - generic [ref=e8]:
+            - generic [ref=e9]:
+              - button "الملف الشخصي" [ref=e10] [cursor=pointer]:
+                - generic [ref=e11]: 
+              - button "المشاركون, 1" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: 
+                - generic [ref=e15]: "1"
+              - button "الرسائل" [expanded] [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+              - button "ملاحظات مشتركة" [ref=e18] [cursor=pointer]:
+                - generic [ref=e19]: 
+            - separator [ref=e20]
+            - generic [ref=e21]:
+              - button "معرض التطبيقات" [ref=e22] [cursor=pointer]:
+                - generic [ref=e23]: 
+              - button "الغرف الجانبية" [ref=e24] [cursor=pointer]:
+                - generic [ref=e25]: 
+              - button "تصويت" [ref=e26] [cursor=pointer]:
+                - generic [ref=e27]: 
+              - button "المؤقت وساعة الإيقاف" [ref=e28] [cursor=pointer]:
+                - generic [ref=e29]: 
+            - separator [ref=e30]
+            - generic [ref=e31]:
+              - button "لوحة معلومات تحليلات التعلم" [ref=e32] [cursor=pointer]:
+                - generic [ref=e33]: 
+              - button "الإعدادات" [ref=e34] [cursor=pointer]:
+                - generic [ref=e35]: 
+        - region "الرسائل" [ref=e38]:
+          - generic [ref=e39]:
+            - heading "الرسائل" [level=2] [ref=e40]
+            - button "خيارات الدردشة" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+            - button "تصغير الرسائل" [ref=e47] [cursor=pointer]:
+              - generic [ref=e49]: 
+          - separator [ref=e50]
+          - generic [ref=e51]:
+            - list [ref=e55]:
+              - listitem:
+                - paragraph [ref=e60]:
+                  - generic [ref=e61]: 
+                  - text: Moderator هو المقدم الآن
+            - button [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: 
+            - generic [ref=e67]:
+              - textbox "مدخلات الرسائل للدردشة دردشة عامة" [ref=e68]:
+                - /placeholder: الرسالة دردشة عامة
+              - button "أرسل رسالة" [ref=e70] [cursor=pointer]:
+                - img [ref=e71]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "random-6402774" [level=1] [ref=e79]:
+              - button "random-6402774" [ref=e80] [cursor=pointer]:
+                - generic [ref=e81]: random-6402774
+                - generic [ref=e82]: 
+            - generic [ref=e83]:
+              - heading "التحكم في الجلسة" [level=2] [ref=e84]
+              - 'button "View users'' connection status, connection: good" [ref=e86] [cursor=pointer]'
+              - button "غادر المجموعة" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]: 
+              - button "خيارات" [ref=e99] [cursor=pointer]:
+                - generic [ref=e101]: 
+          - heading "الناس يتحدثون" [level=2] [ref=e103]
+        - region [ref=e105]:
+          - heading "كاميرا" [level=2] [ref=e106]
+          - generic [ref=e110]:
+            - button "مقدم" [ref=e115]:
+              - generic [ref=e116]: 
+            - generic [ref=e117]:
+              - button "Moderator (أنت) ›" [ref=e120] [cursor=pointer]
+              - img "ميكروفون المستخدم مغلق" [ref=e122]: 
+        - region "Notifications Alt+T":
+          - alert [ref=e124] [cursor=pointer]:
+            - alert [ref=e125]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: 
+                - generic [ref=e129]: تم تطبيق تحديثات التخطيط على الجميع
+            - text: 
+            - progressbar "notification timer" [ref=e132]
+        - region "شريط الإجراءات" [ref=e133]:
+          - heading "شريط الإجراءات" [level=2] [ref=e134]
+          - generic [ref=e135]:
+            - generic [ref=e136]:
+              - generic [ref=e138]:
+                - button "فتح الميكروفون" [ref=e140] [cursor=pointer]:
+                  - generic [ref=e142]: 
+                - button "تغيير جهاز الصوت" [ref=e143]:
+                  - generic [ref=e145]: 
+              - generic [ref=e146]:
+                - button "إلغاء مشاركة الكاميرا" [ref=e147] [cursor=pointer]:
+                  - generic [ref=e149]: 
+                - button "إعدادات الفيديو" [active] [ref=e150]:
+                  - generic [ref=e152]: 
+              - button "مشاركة الشاشة" [ref=e154] [cursor=pointer]:
+                - generic [ref=e156]: 
+              - button "شارك في رد الفعل" [ref=e159] [cursor=pointer]:
+                - generic [ref=e161]: 
+              - button "ارفع يدك" [ref=e162] [cursor=pointer]:
+                - generic [ref=e164]: 
+            - generic [ref=e166]:
+              - button "إعادة العرض الأصلي" [ref=e167] [cursor=pointer]:
+                - generic [ref=e169]: 
+              - button "المنطقة الإعلامية" [ref=e171] [cursor=pointer]:
+                - generic [ref=e173]: 
+  - tooltip "إعدادات الفيديو" [ref=e175]:
+    - generic [ref=e176]: إعدادات الفيديو
+    - img [ref=e178]
+```
