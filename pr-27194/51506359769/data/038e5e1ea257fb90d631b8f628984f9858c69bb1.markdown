@@ -1,0 +1,100 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]: New message from Public Chat
+  - main [ref=e3]:
+    - document [ref=e4]:
+      - generic [ref=e5]:
+        - navigation "Sidebar" [ref=e7]:
+          - generic [ref=e8]:
+            - generic [ref=e9]:
+              - button "Profile" [ref=e10] [cursor=pointer]:
+                - generic [ref=e11]: 
+              - button "Participants, 1" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: 
+                - generic [ref=e15]: "1"
+              - button "Messages" [expanded] [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+              - button "Shared Notes" [ref=e18] [cursor=pointer]:
+                - generic [ref=e19]: 
+            - separator [ref=e20]
+            - generic [ref=e21]:
+              - button "Apps Gallery" [ref=e22] [cursor=pointer]:
+                - generic [ref=e23]: 
+              - button "Breakout Rooms" [ref=e24] [cursor=pointer]:
+                - generic [ref=e25]: 
+              - button "Polling" [ref=e26] [cursor=pointer]:
+                - generic [ref=e27]: 
+              - button "Timer and Stopwatch" [ref=e28] [cursor=pointer]:
+                - generic [ref=e29]: 
+            - separator [ref=e30]
+            - generic [ref=e31]:
+              - button "Learning Analytics Dashboard" [ref=e32] [cursor=pointer]:
+                - generic [ref=e33]: 
+              - button "Settings" [ref=e34] [cursor=pointer]:
+                - generic [ref=e35]: 
+        - region "Messages" [ref=e38]:
+          - generic [ref=e39]:
+            - heading "Messages" [level=2] [ref=e40]
+            - button "Chat options" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+            - button "Minimize Messages" [ref=e47] [cursor=pointer]:
+              - generic [ref=e49]: 
+          - separator [ref=e50]
+          - generic [ref=e51]:
+            - list [ref=e55]:
+              - listitem:
+                - paragraph [ref=e60]:
+                  - generic [ref=e61]: 
+                  - text: Moderator is now the presenter
+            - button [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: 
+            - generic [ref=e67]:
+              - textbox "Message input for chat Public Chat" [ref=e68]:
+                - /placeholder: Message Public Chat
+              - button "Send message" [ref=e70] [cursor=pointer]:
+                - img [ref=e71]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "random-5519809" [level=1] [ref=e79]:
+              - button "random-5519809" [ref=e80] [cursor=pointer]:
+                - generic [ref=e81]: random-5519809
+                - generic [ref=e82]: 
+            - generic [ref=e83]:
+              - heading "Session control" [level=2] [ref=e84]
+              - 'button "View users'' connection status, connection: good" [ref=e86] [cursor=pointer]'
+              - button "Leave" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]: 
+              - button "Options" [ref=e99] [cursor=pointer]:
+                - generic [ref=e101]: 
+          - heading "Talking people" [level=2] [ref=e103]
+        - region [ref=e105]:
+          - heading "Cameras" [level=2] [ref=e106]
+          - generic [ref=e112]:
+            - generic [ref=e115]: Moderator (You)
+            - img "User Microphone Closed" [ref=e117]: 
+        - region "Notifications Alt+T"
+        - region "Actions bar" [ref=e121]:
+          - heading "Actions bar" [level=2] [ref=e122]
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - button "Join audio" [ref=e126] [cursor=pointer]:
+                - generic [ref=e128]: 
+              - button "Share webcam" [ref=e130] [cursor=pointer]:
+                - generic [ref=e132]: 
+              - button "Share your screen" [ref=e134] [cursor=pointer]:
+                - generic [ref=e136]: 
+              - button "Share a reaction" [ref=e139] [cursor=pointer]:
+                - generic [ref=e141]: 
+              - button "Raise your hand" [ref=e142] [cursor=pointer]:
+                - generic [ref=e144]: 
+            - generic [ref=e146]:
+              - button "Restore presentation" [active] [ref=e147] [cursor=pointer]:
+                - generic [ref=e149]: 
+              - button "Media Area" [ref=e151] [cursor=pointer]:
+                - generic [ref=e153]: 
+  - tooltip "Restore presentation" [ref=e155]:
+    - generic [ref=e156]: Restore presentation
+    - img [ref=e158]
+```

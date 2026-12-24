@@ -81,9 +81,9 @@
               - button "Clear all reactions" [ref=e100] [cursor=pointer]
         - generic [ref=e102]:
           - generic [ref=e103]:
-            - heading "random-6392947" [level=1] [ref=e106]:
-              - button "random-6392947" [ref=e107] [cursor=pointer]:
-                - generic [ref=e108]: random-6392947
+            - heading "random-4439230" [level=1] [ref=e106]:
+              - button "random-4439230" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: random-4439230
                 - generic [ref=e109]: 
             - generic [ref=e110]:
               - heading "Session control" [level=2] [ref=e111]
